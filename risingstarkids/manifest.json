@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Rising Star Kids School",
+  "short_name": "Rising Star Kids School",
+  "description": "Rising Star Kids School, Sadulpur (Churu), Rajasthan - Nursery to Primary.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFAF0",
+  "theme_color": "#0B2545",
+  "lang": "en",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
